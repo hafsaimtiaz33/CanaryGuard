@@ -1,5 +1,6 @@
 from canary_manager import get_canary_files
 from integrity_manager import calculate_hash
+from activity_logger import log_activity
 import json
 import os
 def get_canary_status():
@@ -8,11 +9,13 @@ def get_canary_status():
     results = {}
     for file_path, old_hash in registry.items():
         if not os.path.exists(file_path):
-            results[file_path] = "FILE MISSING"
+            status = "FILE MISSING"
         elif calculate_hash(file_path) != old_hash:
-            results[file_path] = "MODIFIED"
+            status = "MODIFIED"
         else:
-            results[file_path] = "SAFE"
+            status = "SAFE"
+        results[file_path] = status
+        log_activity(file_path, status)
     return results
 if __name__ == "__main__":
     status = get_canary_status()
