@@ -58,5 +58,45 @@
         "file": "decoy_environment\\financial_records.xlsx",
         "status": "SAFE",
         "time": "2026-12-05 18:27:31"
+    },
+    {
+        "file": "decoy_environment\\admin_config.json",
+        "status": "FILE MISSING",
+        "time": "2026-12-05 18:30:12"
+    },
+    {
+        "file": "decoy_environment\\customer_data.csv",
+        "status": "SAFE",
+        "time": "2026-12-05 18:30:12"
+    },
+    {
+        "file": "decoy_environment\\employee_credentials.txt",
+        "status": "SAFE",
+        "time": "2026-12-05 18:30:12"
+    },
+    {
+        "file": "decoy_environment\\financial_records.xlsx",
+        "status": "SAFE",
+        "time": "2026-12-05 18:30:12"
+    },
+    {
+        "file": "decoy_environment\\admin_config.json",
+        "status": "SAFE",
+        "time": "2026-12-05 18:30:54"
+    },
+    {
+        "file": "decoy_environment\\customer_data.csv",
+        "status": "SAFE",
+        "time": "2026-12-05 18:30:54"
+    },
+    {
+        "file": "decoy_environment\\employee_credentials.txt",
+        "status": "SAFE",
+        "time": "2026-12-05 18:30:54"
+    },
+    {
+        "file": "decoy_environment\\financial_records.xlsx",
+        "status": "SAFE",
+        "time": "2026-12-05 18:30:54"
     }
 ]
