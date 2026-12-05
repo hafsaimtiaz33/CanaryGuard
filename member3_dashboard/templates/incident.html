@@ -1,0 +1,96 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>Incident Details</h1>
+
+    <div class="incident-card">
+
+        <h2>Incident #{{ incident[0] }}</h2>
+
+        <p>
+            <strong>Event Name:</strong>
+            {{ incident[1] }}
+        </p>
+
+        <p>
+            <strong>Severity:</strong>
+            {{ incident[2] }}
+        </p>
+
+        <p>
+            <strong>Threat Score:</strong>
+            {{ incident[3] }}
+        </p>
+
+        <p>
+            <strong>Description:</strong>
+            {{ incident[4] }}
+        </p>
+
+        <p>
+            <strong>Current Status:</strong>
+            {{ incident[5] }}
+        </p>
+
+        <p>
+            <strong>Created At:</strong>
+            {{ incident[6] }}
+        </p>
+
+        <hr>
+
+        <h3>Update Incident Status</h3>
+
+        <form method="POST"
+              action="{{ url_for('update_incident', incident_id=incident[0]) }}">
+
+            <label for="status">Select New Status:</label>
+
+            <select name="status" id="status" required>
+
+                <option value="Open"
+                    {% if incident[5] == 'Open' %}selected{% endif %}>
+                    Open
+                </option>
+
+                <option value="Investigating"
+                    {% if incident[5] == 'Investigating' %}selected{% endif %}>
+                    Investigating
+                </option>
+
+                <option value="Resolved"
+                    {% if incident[5] == 'Resolved' %}selected{% endif %}>
+                    Resolved
+                </option>
+
+            </select>
+
+            <br><br>
+
+            <button type="submit">
+                Update Status
+            </button>
+
+        </form>
+
+        <hr>
+
+        <a href="{{ url_for('download_report', incident_id=incident[0]) }}">
+            Download PDF Report
+        </a>
+
+        <br><br>
+
+        <a href="{{ url_for('dashboard') }}">
+            Back to Dashboard
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

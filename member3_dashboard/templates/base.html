@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CanaryGuard SOC Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <h2>🛡️ CanaryGuard</h2>
+        <p>Security Operations Center</p>
+
+        <nav>
+            <a href="{{ url_for('dashboard') }}">Dashboard</a>
+            <a href="{{ url_for('dashboard') }}">Incidents</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <h2>Security Monitoring</h2>
+            <span>SOC Admin</span>
+        </header>
+
+        {% block content %}
+        {% endblock %}
+
+    </main>
+
+</body>
+</html>
