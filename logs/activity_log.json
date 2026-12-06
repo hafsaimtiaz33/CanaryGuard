@@ -118,5 +118,80 @@
         "file": "decoy_environment\\financial_records.xlsx",
         "status": "SAFE",
         "time": "2026-12-05 18:33:46"
+    },
+    {
+        "file": "customer_data.csv",
+        "status": "SAFE",
+        "time": "2026-12-06 18:13:11"
+    },
+    {
+        "file": "admin_config.json",
+        "status": "MODIFIED",
+        "time": "2026-12-06 18:13:11"
+    },
+    {
+        "file": "employee_credentials.txt",
+        "status": "FILE MISSING",
+        "time": "2026-12-06 18:13:11"
+    },
+    {
+        "file": "decoy_environment\\admin_config.json",
+        "status": "SAFE",
+        "time": "2026-12-06 18:16:04"
+    },
+    {
+        "file": "decoy_environment\\customer_data.csv",
+        "status": "SAFE",
+        "time": "2026-12-06 18:16:04"
+    },
+    {
+        "file": "decoy_environment\\employee_credentials.txt",
+        "status": "SAFE",
+        "time": "2026-12-06 18:16:04"
+    },
+    {
+        "file": "decoy_environment\\financial_records.xlsx",
+        "status": "SAFE",
+        "time": "2026-12-06 18:16:04"
+    },
+    {
+        "file": "decoy_environment\\admin_config.json",
+        "status": "MODIFIED",
+        "time": "2026-12-06 18:16:42"
+    },
+    {
+        "file": "decoy_environment\\customer_data.csv",
+        "status": "SAFE",
+        "time": "2026-12-06 18:16:42"
+    },
+    {
+        "file": "decoy_environment\\employee_credentials.txt",
+        "status": "SAFE",
+        "time": "2026-12-06 18:16:42"
+    },
+    {
+        "file": "decoy_environment\\financial_records.xlsx",
+        "status": "SAFE",
+        "time": "2026-12-06 18:16:42"
+    },
+    {
+        "file": "decoy_environment\\admin_config.json",
+        "status": "SAFE",
+        "time": "2026-12-06 18:17:43"
+    },
+    {
+        "file": "decoy_environment\\customer_data.csv",
+        "status": "SAFE",
+        "time": "2026-12-06 18:17:43"
+    },
+    {
+        "file": "decoy_environment\\employee_credentials.txt",
+        "status": "SAFE",
+        "time": "2026-12-06 18:17:43"
+    },
+    {
+        "file": "decoy_environment\\financial_records.xlsx",
+        "status": "SAFE",
+        "time": "2026-12-06 18:17:43"
     }
 ]
