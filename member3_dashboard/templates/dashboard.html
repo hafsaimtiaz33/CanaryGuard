@@ -1,0 +1,75 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>SOC Dashboard</h1>
+
+    <p>Welcome to CanaryGuard Security Operations Center</p>
+
+    <!-- Dashboard Statistics -->
+    <div class="stats">
+
+        <div class="incident-card">
+            <h2>Total Incidents</h2>
+            <h1>{{ total_incidents }}</h1>
+        </div>
+
+        <div class="incident-card">
+            <h2>High / Critical</h2>
+            <h1>{{ high_incidents }}</h1>
+        </div>
+
+        <div class="incident-card">
+            <h2>Medium Severity</h2>
+            <h1>{{ medium_incidents }}</h1>
+        </div>
+
+        <div class="incident-card">
+            <h2>Low Severity</h2>
+            <h1>{{ low_incidents }}</h1>
+        </div>
+
+    </div>
+
+    <!-- Recent Incidents -->
+    <h2>Recent Incidents</h2>
+
+    {% for incident in incidents %}
+
+    <div class="incident-card">
+
+        <h3>{{ incident[1] }}</h3>
+
+        <p>
+            <strong>Severity:</strong>
+            {{ incident[2] }}
+        </p>
+
+        <p>
+            <strong>Threat Score:</strong>
+            {{ incident[3] }}
+        </p>
+
+        <p>
+            <strong>Status:</strong>
+            {{ incident[5] }}
+        </p>
+
+        <a href="{{ url_for('incident_detail', incident_id=incident[0]) }}">
+            View Details
+        </a>
+
+    </div>
+
+    {% else %}
+
+    <p>No incidents found.</p>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}
