@@ -1,6 +1,7 @@
 {
     "decoy_environment\\admin_config.json": "da95c4103cf4c0ff4b562d35918ba998e0b37f7d5bc9e1265e7502c8725a8e60",
     "decoy_environment\\customer_data.csv": "0f1249f85f8fd0262dd3c0fd1cad521ebc3ff91f112b27bf3d5a98a48ebcd0d8",
-    "decoy_environment\\employee_credentials.txt": "8d06d7de4f5a2c35912cfa5da9f1e55bfe6bbf1ba072e70247426519b95fd9f9",
-    "decoy_environment\\financial_records.xlsx": "4d46539d469ec3c310b5ac1c0eb1207dcd6ed53d32a06daa91583fb5037858e1"
+    "decoy_environment\\employee_credentials.txt": "a0d1adb20e29250fc237992b2d0d3185342ce6b148fa96a35e65ff5335cff572",
+    "decoy_environment\\financial_records.xlsx": "4d46539d469ec3c310b5ac1c0eb1207dcd6ed53d32a06daa91583fb5037858e1",
+    "decoy_environment\\HAFSA.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 }
